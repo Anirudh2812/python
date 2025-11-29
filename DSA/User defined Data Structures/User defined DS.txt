@@ -1,0 +1,10 @@
+B. User defined Data Structures:
+1. Stack (using List or Dequeue)
+2. Queue
+3. Heap (customizable)
+4. Tree
+5. Linked List
+6. Graph
+7. Hash Map
+8. Trie
+9. Array

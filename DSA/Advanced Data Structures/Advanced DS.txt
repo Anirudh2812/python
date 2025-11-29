@@ -1,0 +1,8 @@
+C. Advanced Data Structures (from collections module)
+1. collections.deque
+2. collections.namedtuple
+3. collections.counter
+4. collections.OrderedDict
+5. collections.defaultdict
+6. heapq    
+7. queue.Queue, LifoQueue, PriorityQueue
